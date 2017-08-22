@@ -6,3 +6,7 @@ In provisioning directory, we have made an Ansible project for installing Keyclo
 
 ## Keycloack server
 
+* Centos 7
+* Java 1.8
+* Keycloak 3.2.1.Final
+
