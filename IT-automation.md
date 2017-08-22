@@ -23,5 +23,5 @@ We have also created a keycloak user we can use for accessing to admin web page:
 
 You can access server with http://localhost:8080
 
-More info in [Keycloak](http://www.keycloak.org/).
+More info in [Keycloak website](http://www.keycloak.org/).
 
