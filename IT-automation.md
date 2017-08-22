@@ -11,7 +11,7 @@ Once started, you can log to server with `vagrant ssh`.
 This server has: 
 * Centos 7
 * Java 1.8
-* Keycloak 3.2.1.Final
+* Keycloak 3.2.1.Final 
 
 # Admin web page
 
@@ -22,3 +22,6 @@ We have also created a keycloak user we can use for accessing to admin web page:
 * Password: .admin8$
 
 You can access server with http://localhost:8080
+
+More info in [Keycloak](http://www.keycloak.org/).
+
