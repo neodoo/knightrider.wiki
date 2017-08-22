@@ -1,1 +1,24 @@
-xxx
+We are using Vagrant and Ansible for automate IT project.
+
+You need Virtualbox, Vagrant and Ansible.
+
+In root project directory, you have to execute `vagrant up` and a virtual machine will be created and started in VirtualBox.
+
+Once started, you can log to server with `vagrant ssh`.
+
+# Keycloak server
+
+This server has: 
+* Centos 7
+* Java 1.8
+* Keycloak 3.2.1.Final
+
+# Admin web page
+
+By default, ports 8080 and 9990 are redirect to localhost.  
+
+We have also created a keycloak user we can use for accessing to admin web page:
+* Username: admin
+* Password: .admin8$
+
+You can access server with http://localhost:8080
