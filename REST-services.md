@@ -4,9 +4,9 @@ This is a list of REST services used in our mobile application but also an API f
 
 TODO
 
-@Path("/show_free_vehicles")
-@GET
-@Produces(MediaType.APPLICATION_JSON)
+@Path("/show_free_vehicles")  
+@GET  
+@Produces(MediaType.APPLICATION_JSON)  
 
 returns a list of free vehicles in the database and the count of free vehicles.
 
