@@ -15,104 +15,106 @@ returns a list of free vehicles in the database and the count of free vehicles.
    
    
 ### @Path("/show_reserved_vehicles")  
-@GET
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username")String username
-
-returns a list of vehicles reserved by the user with username ="username". The list can be null (the user hasn't any vehicles reserved) or 1 (the user has 1 vehicle reserved).
-
+@GET   
+@Produces(MediaType.APPLICATION_JSON)    
+@QueryParam("username")String username   
+    
+returns a list of vehicles reserved by the user with username ="username". The list can be null (the user hasn't any vehicles reserved) or 1 (the user has 1 vehicle reserved).   
+    
 {"response":[{"id_vehicle":2,"state":"online","rent_state":"reserved","color":"amarillo","vin":"2020RRS","battery_level":75,"battery_range":310.0,"latitude":41.662,"longitude":-0.8713,"inside_temp":0.0,"outside_temp":0.0,"sun_roof":false}],"count":1}
-
-{"response":[null],"count":0}
-
-
-@Path("/canBook")
-@POST
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username")String username, @QueryParam("vehicle")int vehicle 
-
-returns true if the user "username" was able to reserver the vehicle "vehicle".
-
-{"response":{"result":true,"reason":""}}
-
-returns false and the reason if the user wasn't able to reserve the vehicle "vehicle".
-
+    
+{"response":[null],"count":0}   
+   
+  
+### @Path("/canBook")  
+@POST  
+@Produces(MediaType.APPLICATION_JSON)  
+@QueryParam("username")String username, @QueryParam("vehicle")int vehicle   
+  
+returns true if the user "username" was able to reserver the vehicle "vehicle".  
+   
+{"response":{"result":true,"reason":""}}   
+   
+returns false and the reason if the user wasn't able to reserve the vehicle "vehicle".  
+   
 {"response":{"result":false,"reason":"You have another vehicle reserved"}}
+   
+    
+### @Path("/can_liberated")    
+@POST   
+@Produces(MediaType.APPLICATION_JSON)     
+@QueryParam("username")String username, @QueryParam("vehicle")int vehicle    
+    
+returns true if the user "username" was able to release the reserved vehicle "vehicle".    
 
+{"response":{"result":true,"reason":""}}    
+     
+returns false and the reason if the user "username" wasn't able to release the reserved vehicle "vehicle".   
+    
+{"response":{"result":false,"reason":"An error has occurred"}}    
+    
+     
+### @Path("/rent")   
+@POST   
+@Produces(MediaType.APPLICATION_JSON)   
+@QueryParam("username")String username, @QueryParam("vehicle")int vehicleId   
+   
+returns true if the user "username" was able to rent the vehicle "vehicle"  
 
-@Path("/can_liberated")
-@POST
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username")String username, @QueryParam("vehicle")int vehicle
-
-returns true if the user "username" was able to release the reserved vehicle "vehicle".
-
-{"response":{"result":true,"reason":""}}
-
-returns false and the reason if the user "username" wasn't able to release the reserved vehicle "vehicle".
-
-{"response":{"result":false,"reason":"An error has occurred"}}
-
-@Path("/rent")
-@POST
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username")String username, @QueryParam("vehicle")int vehicleId
-
-returns true if the user "username" was able to rent the vehicle "vehicle"
-
-{"response":{"result":true,"reason":""}}
-
-returns false and the reason if the username "username" wasn't able to rent the vehicle "vehicle".
-
-{"response":{"result":false,"reason":"You have another reserved vehicle"}}
-
-
-@Path("/registerBd")
-@POST
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("email") String email, @QueryParam("password") String pass, @QueryParam("name") String name, @QueryParam("surname") String surname, @QueryParam("birthday") String birth, @QueryParam("phone") int phone, @QueryParam("driveNumber") String driveNumber, @QueryParam("driveDate") String driveDate, 
+{"response":{"result":true,"reason":""}}   
+  
+returns false and the reason if the username "username" wasn't able to rent the vehicle "vehicle".    
+    
+{"response":{"result":false,"reason":"You have another reserved vehicle"}}    
+    
+    
+### @Path("/registerBd")   
+@POST   
+@Produces(MediaType.APPLICATION_JSON)   
+@QueryParam("email") String email, @QueryParam("password") String pass, @QueryParam("name") String name,  
+@QueryParam("surname") String surname, @QueryParam("birthday") String birth, @QueryParam("phone") int phone, @QueryParam("driveNumber") String driveNumber, @QueryParam("driveDate") String driveDate, 
 @QueryParam("creditNumber") String creditCardNumber, @QueryParam("creditCardName") String creditCardName, @QueryParam("creditCardCVS") int creditCardCVS, @QueryParam("creditCardDate") String creditCardDate
-
-returns true if the user registration with all parameters is correct
-
-{"response":{"result":true,"reason":""}}
-
-returns false an the reason if the user registration fails
-
-{"response":{"result":false,"reason":"Failed to register user"}}
-
-
-@Path("/check_rent")
-@GET
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username") String username
-
-returns a list of vehicles rented by the user with username ="username". The list can be null (the user hasn't any vehicles rented) or 1 (the user has 1 vehicle rented).
-
+    
+returns true if the user registration with all parameters is correct    
+    
+{"response":{"result":true,"reason":""}}   
+   
+returns false an the reason if the user registration fails   
+     
+{"response":{"result":false,"reason":"Failed to register user"}}    
+   
+  
+### @Path("/check_rent")   
+@GET   
+@Produces(MediaType.APPLICATION_JSON)   
+@QueryParam("username") String username   
+   
+returns a list of vehicles rented by the user with username ="username". The list can be null (the user hasn't any vehicles rented) or 1 (the user has 1 vehicle rented).   
+    
 {"response":[{"id_vehicle":3,"state":"online","rent_state":"rented","color":"azul","vin":"1818GGJ","battery_level":90,"battery_range":454.0,"latitude":41.65021,"longitude":-0.8799,"inside_temp":0.0,"outside_temp":0.0,"sun_roof":true}],"count":1}
-
-{"response":[null],"count":0}
-
-
-@Path("/show_rent")
-@GET
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username") String username
-
-returns start date and initial battery of the rented vehicle by the user "username"
-		
+     
+{"response":[null],"count":0}    
+    
+     
+### @Path("/show_rent")   
+@GET     
+@Produces(MediaType.APPLICATION_JSON)    
+@QueryParam("username") String username    
+    
+returns start date and initial battery of the rented vehicle by the user "username"    
+	     	
 {"response":{"battery_start":90,"date_start":1504615765000}}
-
-
-@Path("/finish")
-@POST
-@Produces(MediaType.APPLICATION_JSON)
-@QueryParam("username")String username, @QueryParam("vehicle")int vehicle
-		
-return true and the price if successful 
-
-{"response":{"result":true,"reason":"2.14"}}
-
-return false and the reason if not successful
-
-{"response":{"result":true,"reason":"error finishing rent"}}
+     
+    
+### @Path("/finish")     
+@POST    
+@Produces(MediaType.APPLICATION_JSON)    
+@QueryParam("username")String username, @QueryParam("vehicle")int vehicle     
+    		
+return true and the price if successful      
+    
+{"response":{"result":true,"reason":"2.14"}}     
+    
+return false and the reason if not successful   
+   
+{"response":{"result":true,"reason":"error finishing rent"}}   
