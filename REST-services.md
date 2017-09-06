@@ -12,9 +12,9 @@ returns a list of free vehicles in the database and the count of free vehicles.
 
 {"response":
 [{"id_vehicle":1,"state":"online","rent_state":"free","color":"rojo","vin":"1010DKR","battery_level":40,"battery_range":99.0,"latitude":41.6563497,"longitude":-0.876566,"inside_temp":0.0,"outside_temp":0.0,"sun_roof":true},{"id_vehicle":3,"state":"online","rent_state":"free","color":"azul","vin":"1818GGJ","battery_level":90,"battery_range":454.0,"latitude":41.65021,"longitude":-0.8799,"inside_temp":0.0,"outside_temp":0.0,"sun_roof":true}],"count":2}
-
-
-@Path("/show_reserved_vehicles")
+   
+   
+### @Path("/show_reserved_vehicles")  
 @GET
 @Produces(MediaType.APPLICATION_JSON)
 @QueryParam("username")String username
