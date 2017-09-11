@@ -15,6 +15,14 @@ This server has:
 * Keycloak 3.2.1.Final 
 * MariaDB
 
+## Apache Tomcat
+
+All Tomcat ports are shifted 10000.
+
+You can access with http://localhost:18080
+
+_The Web Container hosts a WAR project with REST API, services invoked from the mobile application._
+
 ## Keycloak
 
 By default, ports 8080 and 9990 are redirect to localhost.  
@@ -25,15 +33,9 @@ We have also created a keycloak user we can use for accessing to admin web page:
 * Username: admin
 * Password: .admin8$
 
+This server allows to authenticate to others systems such as REST services.
+
 More info in [Keycloak website](http://www.keycloak.org/).
-
-## Apache Tomcat
-
-All Tomcat ports are shifted 10000.
-
-You can access with http://localhost:18080
-
-The Web Container hosts a WAR project with REST API, services invoked from the mobile application.
 
 # keycloak-client project
 
