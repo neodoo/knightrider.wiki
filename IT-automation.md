@@ -40,9 +40,3 @@ More info in [Keycloak website](http://www.keycloak.org/).
 ## MariaDB
 
 This is the database used by the project.
-
-# keycloak-client project
-
-This is only a small project for testing class we will use in other projects for manage users.
-
-There's also a main class for initialise Keycloak configuration with a realm, client and user for Knightrider application.
