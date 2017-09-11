@@ -1,6 +1,6 @@
 Welcome to the knightrider wiki!
 
-[[Automatización IT|IT automation]]
+[[IT automation|IT automation]]
 
 [[Database|Database]]
 
