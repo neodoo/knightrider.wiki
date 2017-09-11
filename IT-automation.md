@@ -29,7 +29,11 @@ More info in [Keycloak website](http://www.keycloak.org/).
 
 ## Apache Tomcat
 
-This Java Web Container hosts a WAR project with REST API.
+All Tomcat ports are shifted 10000.
+
+You can access with http://localhost:18080
+
+The Web Container hosts a WAR project with REST API, services invoked from the mobile application.
 
 # keycloak-client project
 
