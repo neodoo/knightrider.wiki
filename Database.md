@@ -1,7 +1,7 @@
 The database is MySQL or MariaDB
 
-# Tables
+## Tables
 
-TODO
+
 
 Auth server uses H2 database but it can be changed by other.
