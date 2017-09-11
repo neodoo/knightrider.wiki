@@ -25,8 +25,6 @@ _The Web Container hosts a WAR project with REST API, services invoked from the 
 
 ## Keycloak
 
-By default, ports 8080 and 9990 are redirect to localhost.  
-
 You can access server with http://localhost:8080 or directly with ip server.
 
 We have also created a keycloak user we can use for accessing to admin web page:
