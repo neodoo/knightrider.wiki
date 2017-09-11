@@ -6,6 +6,8 @@ In root project directory, you have to execute `vagrant up` and a virtual machin
 
 Once started, you can log to server with `vagrant ssh`.
 
+# Server
+
 This server has: 
 * Centos 7
 * Java 1.8
@@ -13,21 +15,19 @@ This server has:
 * Keycloak 3.2.1.Final 
 * MariaDB
 
-# Keycloak server
-
-## Admin web page
+## Keycloak
 
 By default, ports 8080 and 9990 are redirect to localhost.  
+
+You can access server with http://localhost:8080 or directly with ip server.
 
 We have also created a keycloak user we can use for accessing to admin web page:
 * Username: admin
 * Password: .admin8$
 
-You can access server with http://localhost:8080
-
 More info in [Keycloak website](http://www.keycloak.org/).
 
-# Apache Tomcat
+## Apache Tomcat
 
 This Java Web Container hosts a WAR project with REST API.
 
