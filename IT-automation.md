@@ -37,6 +37,10 @@ _This server allows to authenticate to others systems such as REST services._
 
 More info in [Keycloak website](http://www.keycloak.org/).
 
+## MariaDB
+
+This is the database used by the project.
+
 # keycloak-client project
 
 This is only a small project for testing class we will use in other projects for manage users.
