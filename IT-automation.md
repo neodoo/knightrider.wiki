@@ -33,7 +33,7 @@ We have also created a keycloak user we can use for accessing to admin web page:
 * Username: admin
 * Password: .admin8$
 
-This server allows to authenticate to others systems such as REST services.
+_This server allows to authenticate to others systems such as REST services._
 
 More info in [Keycloak website](http://www.keycloak.org/).
 
