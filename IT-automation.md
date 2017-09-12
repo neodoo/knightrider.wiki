@@ -25,9 +25,7 @@ By default, automation generates a server with the following elements:
 
 This is the web container where services that simulate the Tesla API and the REST calls of the application are hosted.
 
-All Tomcat ports are shifted 10000.
-
-You can access with http://localhost:18080
+You can access with http://localhost:8080
 
 _The Web Container hosts a WAR project with REST API, services invoked from the mobile application._
 
@@ -37,7 +35,9 @@ More info in [Tomcat website](http://tomcat.apache.org/).
 
 This is the authentication server.
 
-You can access server with http://localhost:8080 or directly with ip server.
+You can access server with http://localhost:9080 or directly with ip server.
+
+Note: All ports are shifted 1000.
 
 We have also created a keycloak user we can use for accessing to admin web page:
 * Username: admin
