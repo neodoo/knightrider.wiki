@@ -19,6 +19,6 @@ There's also a main class for initialise Keycloak configuration with a realm, cl
 
 # Services
 
-[[Tesla API simulation]]
+[[Tesla API simulation|Tesla API simulation]]
 
-[[REST services|REST services]]
+[[Renting services|Renting services]]
