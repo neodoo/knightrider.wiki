@@ -14,13 +14,12 @@ By default, automation generates a server with the following elements:
 * Centos 7
 * Java 1.8
 * Apache Tomcat 8.5
-** Web container where services that simulate the Tesla API and the REST calls of the application are hosted.
 * Keycloak 3.2.1.Final 
-** System Authentication Server.
 * MariaDB
-** Database.
 
 ## Apache Tomcat
+
+This is the web container where services that simulate the Tesla API and the REST calls of the application are hosted.
 
 All Tomcat ports are shifted 10000.
 
@@ -29,6 +28,8 @@ You can access with http://localhost:18080
 _The Web Container hosts a WAR project with REST API, services invoked from the mobile application._
 
 ## Keycloak
+
+This is the authentication server.
 
 You can access server with http://localhost:8080 or directly with ip server.
 
@@ -42,4 +43,4 @@ More info in [Keycloak website](http://www.keycloak.org/).
 
 ## MariaDB
 
-This is the database used by the project.
+This is the database.
