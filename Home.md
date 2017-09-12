@@ -12,13 +12,17 @@ This is only a small project for testing class we will use in other projects for
 
 There's also a main class for initialise Keycloak configuration with a realm, client and user for Knightrider application.
 
-
-[[IT automation|IT automation]]
-
-[[Database|Database]]
-
-# Services
+# XXX
 
 [[Tesla API simulation|Tesla API simulation]]
 
 [[Renting services|Renting services]]
+
+[[Authentication server|Authentication server]]
+
+[[Renting mobile app|Renting mobile app]]
+
+[[Database|Database]]
+
+[[IT automation|IT automation]]
+
