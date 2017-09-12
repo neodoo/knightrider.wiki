@@ -1,5 +1,10 @@
 **Vagrant** creates a virtual machine in **Virtualbox** and it is automatically installed with **Ansible** scripts
 
+More info :
+* [Vagrant](https://www.vagrantup.com)
+* [Ansible](https://www.ansible.com)
+* [Virtualbox](https://www.virtualbox.org)
+
 # How to start
 
 In root project directory, you have to execute `vagrant up` and a virtual machine will be created and started in VirtualBox.
