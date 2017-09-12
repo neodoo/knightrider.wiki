@@ -31,6 +31,8 @@ You can access with http://localhost:18080
 
 _The Web Container hosts a WAR project with REST API, services invoked from the mobile application._
 
+More info in [Tomcat website](http://tomcat.apache.org/).
+
 ## Keycloak
 
 This is the authentication server.
