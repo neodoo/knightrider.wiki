@@ -17,6 +17,8 @@ By default, automation generates a server with the following elements:
 * Keycloak 3.2.1.Final 
 * MariaDB
 
+[[https://github.com/neodoo/knightrider/blob/master/documentation/img/architecture_minimal.png|alt=Minimal architecture]]
+
 ## Apache Tomcat
 
 This is the web container where services that simulate the Tesla API and the REST calls of the application are hosted.
