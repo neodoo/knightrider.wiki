@@ -1,5 +1,7 @@
 We have taken as reference the same specifications of the **Tesla API** to take as base to export to the **OSVehicle** project.
 
+More info in [Tesla](http://www.tesla.com) and [OSVehicle](https://www.osvehicle.com).
+
 # Tesla Model S JSON
 
 We have used the unofficial documentation from Tim Dorr.
