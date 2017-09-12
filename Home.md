@@ -14,7 +14,7 @@ There's also a main class for initialise Keycloak configuration with a realm, cl
 
 # XXX
 
-[[Tesla API simulation|Tesla API simulation]]
+[[Car API simulation|Car API simulation]]
 
 [[Renting services|Renting services]]
 
