@@ -1,9 +1,6 @@
 **Vagrant** creates a virtual machine in **Virtualbox** and it is automatically installed with **Ansible** scripts
 
-More info :
-* [Vagrant](https://www.vagrantup.com)
-* [Ansible](https://www.ansible.com)
-* [Virtualbox](https://www.virtualbox.org)
+More info in [Vagrant](https://www.vagrantup.com), [Ansible](https://www.ansible.com) and [Virtualbox](https://www.virtualbox.org) websites.
 
 # How to start
 
