@@ -1,0 +1,15 @@
+We have taken as reference the same specifications of the **Tesla API** to take as base to export to the **OSVehicle** project.
+
+# Tesla Model S JSON
+
+We have used the unofficial documentation from Tim Dorr.
+
+More info in [Tim Dorr documentation](http://docs.timdorr.apiary.io).
+
+# Car API simulation
+
+The project is a WAR application that implements the Tesla API specification.
+
+This project is made with Java EE platform using servlets, JPA and REST services. 
+
+To these services, the mobile rental car application is connected.
