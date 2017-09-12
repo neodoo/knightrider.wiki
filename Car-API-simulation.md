@@ -6,7 +6,7 @@ We have used the unofficial documentation from Tim Dorr.
 
 More info in [Tim Dorr documentation](http://docs.timdorr.apiary.io).
 
-# Car API simulation
+# WAR application
 
 The project is a WAR application that implements the Tesla API specification.
 
