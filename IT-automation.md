@@ -1,19 +1,24 @@
-We are using Vagrant and Ansible for automate IT project.
+**Vagrant** creates a virtual machine in **Virtualbox** and it is automatically installed with **Ansible** scripts
 
-You need Virtualbox, Vagrant and Ansible.
+# How to start
 
 In root project directory, you have to execute `vagrant up` and a virtual machine will be created and started in VirtualBox.
 
 Once started, you can log to server with `vagrant ssh`.
 
-# Server
+# Architecture
 
-This server has: 
+We have created a minimal architecture for the project, although it should evolve into production environments.
+
+By default, automation generates a server with the following elements:
 * Centos 7
 * Java 1.8
 * Apache Tomcat 8.5
+** Web container where services that simulate the Tesla API and the REST calls of the application are hosted.
 * Keycloak 3.2.1.Final 
+** System Authentication Server.
 * MariaDB
+** Database.
 
 ## Apache Tomcat
 
