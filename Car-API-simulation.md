@@ -7,15 +7,16 @@ More info in [Tesla](http://www.tesla.com) and [OSVehicle](https://www.osvehicle
 We have used the unofficial documentation from Tim Dorr.
 
 List of features functionality to monitor and control the Model S remotely :
+
 * Authentication
-**Tokens
+    * Tokens
 * Vehicles
-** Vehicle Collection
-** States and Settings
+    * Vehicle Collection
+    * States and Settings
 * Vehicle Commands
-** Wake Up Car 
-** Set Valet Mode 
-** TODO
+    * Wake Up Car 
+    * Set Valet Mode 
+    * TODO
 
 More info in [Tim Dorr documentation](http://docs.timdorr.apiary.io).
 
