@@ -10,13 +10,36 @@ List of features functionality to monitor and control the Model S remotely :
 
 * Authentication
     * Tokens
+        * Get an Access Token
 * Vehicles
     * Vehicle Collection
+        * List all Vehicles 
     * States and Settings
+        * Mobile Access
+        * Charge State
+        * Climate Settings
+        * Driving and Position
+        * GUI Settings
+        * Vehicle State
 * Vehicle Commands
-    * Wake Up Car 
+    * Wake Up Car
     * Set Valet Mode 
-    * TODO
+    * Reset Valet PIN
+    * Open Charge Port
+    * Set Charge Limit to Standard
+    * Set Charge Limit to Max Range
+    * Set Charge Limit
+    * Start Chagrging
+    * Stop Charging
+    * Flash Lights
+    * Honk Horn
+    * Lock Doors
+    * Set Temperature
+    * Start HVAC System
+    * Stop HVAC System
+    * Move Pano Roof
+    * Remote Start
+    * Open Trunk/Frunk
 
 More info in [Tim Dorr documentation](http://docs.timdorr.apiary.io).
 
