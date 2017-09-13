@@ -2,84 +2,388 @@ This is a list of REST services used in our mobile application but also an API f
 
 ## Obtener vehículos libres
 
-GET 
-http://drivip.neodoo.es:8080/renting/v1/show_free_vehicles
+returns a list with available free vehicles
 
-## Ver detalles de un vehículo
+**GET** http://drivip.neodoo.es:8080/renting/v1/show_free_vehicles
 
-GET 
-http://drivip.neodoo.es:8080/renting/v1/{vehicleId}/show_details
+### **Request**
+
+**Headers**
+
+### **Response**
+{  
+> "response":[  
+>>{  
+>>>"id_vehicle":1,  
+"state":"online",  
+"rent_state":"free",  
+"color":"rojo",  
+"vin":"1010DKR",  
+"battery_level":40,  
+"battery_range":99.0,  
+"latitude":41.6563497,  
+"longitude":-0.876566,  
+"inside_temp":0.0,  
+"outside_temp":0.0,  ### **Parameters**
+____email____:the email of the user. example:alejandro@gmail.com
+____vehicle_id_____: the id og the vehicle. example:1
+
+"sun_roof":true,  
+"model":"S"  
+
+}  
+
+],  
+"count":1  
+
+}  
+
+***
 
 ## Obtener vehículos reservados
 
-GET 
-http://drivip.neodoo.es:8080/renting/v1/show_reserved_vehicles
-public Response listReservedVehicles(@QueryParam("username")String username) throws Exception {
+returns a list with reserved vehicles
 
+**GET** http://drivip.neodoo.es:8080/renting/v1/show_reserved_vehicles?username=email
+
+### **Parameters**
+_____email_____: the email of the username. example:alejandro@gmail.com
+
+### **Request**
+
+**Headers**
+
+### **Response**
+{
+>"response":[
+>>{
+>>>"id_vehicle":1,
+"state":"online",
+"rent_state":"reserved",
+"color":"rojo",
+"vin":"1010DKR",
+"battery_level":40,
+"battery_range":99.0,
+"latitude":41.6563497,
+"longitude":-0.876566,
+"inside_temp":0.0,
+"outside_temp":0.0,
+"sun_roof":true,
+"model":"S"
+
+}
+
+],
+
+"count":1
+
+}
+
+***
 ## Reservar un vehículo
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/book
-public Response book(@QueryParam("username")String username, @QueryParam("vehicle")int vehicle) throws 
+reserve a vehicle
 
-## Puede el usuario reservar
+**POST** http://drivip.neodoo.es:8080/renting/v1/book?username=email&vehicle=vehicle_id
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/can_book
-public Response canBook(@QueryParam("username")String username) throws Exception {
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com  
+_____vehicle_id_____: the id og the vehicle. example:1
 
-## Está el vehículo liberado
+### **Request**
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/liberated
-public Response liberated(@QueryParam("username")String username, @QueryParam("vehicle")int vehicle) throws Exception {
+**Headers**
+Authorization:Bearer {access_token}
+
+### **Response**
+{
+>"response":{
+>>"result":true,
+"reason":""
+
+}
+
+}
+
+***
+
+## Liberar el vehiculo
+
+free the vehicle
+
+**POST** http://drivip.neodoo.es:8080/renting/v1/liberated?username=email&vehicle=vehicle_id
+
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com  
+_____vehicle_id_____: the id og the vehicle. example:1  
+
+### **Request**
+
+**Headers**
+Authorization:Bearer {access_token}
+
+### **Response**
+{
+>"response{"response":
+>>"result":true,
+"reason":"Su coche ha sido liberado"
+
+}
+
+}
+
+***
 
 ## Alquilar un vehículo
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/rent
-public Response rented(@QueryParam("username")String username, @QueryParam("vehicle")int vehicleId ) throws Exception {
+rent a vehicle
+
+**POST** http://drivip.neodoo.es:8080/renting/v1/rent?username=email&vehicle=vehicle_id
+
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com  
+_____vehicle_id_____: the id og the vehicle. example:1
+
+### **Request**
+
+**Headers**
+Authorization:Bearer {access_token}
+
+
+### **Response**
+{
+>"response":{
+>>"result":true,
+"reason":"Ha comenzado su alquiler"
+
+}
+
+}
+
+***
 
 ## Registrar en la base de datos
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/registerBd
-	public Response registerBd(@QueryParam("email") String email, @QueryParam("password") String pass, @QueryParam("name") String name, @QueryParam("surname") String surname, 
-			@QueryParam("birthday") String birth, @QueryParam("phone") int phone, @QueryParam("driveNumber") String driveNumber, @QueryParam("driveDate") String driveDate, 
-			@QueryParam("creditNumber") String creditCardNumber, @QueryParam("creditCardName") String creditCardName, @QueryParam("creditCardCVS") int creditCardCVS, @QueryParam("creditCardDate") String creditCardDate){
+registers the user in the database
+
+**POST** http://drivip.neodoo.es:8080/renting/v1/registerBd?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
+
+### **Parameters**
+_____email_____: The email of the user. Example: alejandro@gmail.com  
+_____password_____: The password of the user. Example: password123$     
+_____name_____: The name of the user. Example: Alejandro.  
+_____surname_____: The surname of the user. Example: Hernandez Pardos.  
+_____birthday_____: The birthday of the user. Example: 1999-01-01   
+_____phone_____: The phone number of the suer. Example:666666666  
+_____driveNumber_____: The number of the user's driving license. Example:12345678j  
+_____driveDate_____: The Expiration date of the user's driving license. Example: 1999-01-01  
+_____creditNumber_____: The number of the user's credit card. Example: 1234567898765  
+_____creditCardName_____: The name of the credit card owner. Example Alejandro Hernandez Pardos  
+_____creditCardCVS_____: The CVS of the credir card. Example: 123  
+_____creditCardDate_____: The Expiration date of the user's credit card. Example: 1999-01-01  
+
+
+### **Request**
+
+**Headers**
+
+### **Response**
+{
+>"response":{
+>>"result":true,
+"reason":"Usuario registrado correctamente"
+
+}
+
+}
+
+***
 
 ## Comprobar alquiler
 
-GET
-http://drivip.neodoo.es:8080/renting/v1/check_rent
-public Response checkRented(@QueryParam("username") String username)
+returns a list with rented cars
 
-## Ver alquiler
+**GET** http://drivip.neodoo.es:8080/renting/v1/check_rent?username=email
 
-GET
-http://drivip.neodoo.es:8080/renting/v1/show_rent
-public Response showRented(@QueryParam("username") String username) throws Exception {
+### **Parameters**
+_____email_____: The email of the user. Example: alejandro@gmail.com  
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+{
+>"response":[
+>>{
+>>>"id_vehicle":3,
+"state":"online",
+"rent_state":"rented",
+"color":"azul",
+"vin":"1818GGJ",
+"battery_level":90,
+"battery_range":454.0,
+"latitude":41.65021,
+"longitude":-0.8799,
+"inside_temp":0.0,
+"outside_temp":0.0,
+"sun_roof":true,
+"model":null
+
+}
+
+],
+
+"count":1
+
+}
+
+***
+
+## Ver alquiler en curso
+
+returns information about the rented car
+
+**GET** http://drivip.neodoo.es:8080/renting/v1/show_rent?username=email
+
+### **Parameters**
+_____email_____: The email of the user. Example: alejandro@gmail.com  
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+{
+>"response":{
+>>"battery_start":90,
+"date_start":1505331391000
+
+}
+
+}
+
+***
 
 ## Finalizar alquiler del coche
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/finish
-public Response finish(@QueryParam("username")String username, @QueryParam("vehicle")int vehicle) throws Exception {
+finishes the rental of the car and returns the rental price
+
+**POST** http://drivip.neodoo.es:8080/renting/v1/finish?username=email&vehicle=vehicle_id
+
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com  
+_____vehicle_id_____: the id og the vehicle. example:1
+
+### **Request**
+
+**Headers**
+Authorization:Bearer {access_token}
+
+### **Response**
+{
+>"response":{
+>>"result":true,
+"reason":"9.55"
+
+}
+
+}
+
+***
 
 ## Ver el perfil
 
-GET
-http://drivip.neodoo.es:8080/renting/v1/show_my_profile
-public Response showMyProfile(@QueryParam("username")String username) throws Exception {
+returns information about the user
+
+**GET** http://drivip.neodoo.es:8080/renting/v1/show_my_profile?username=email
+
+### **Parameters**
+_____email_____: the email of the username. example:alejandro@gmail.com
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+{
+>"response":{
+>>"num_travels":6,
+"cost":92.39,
+"time":2.6396935E7,
+"average":15.4,
+"name":"alejandro"
+
+}
+
+}
+
+***
 
 ## Listar los viajes del usuario
 
-GET
-http://drivip.neodoo.es:8080/renting/v1/list_travels
-public Response listTravels(@QueryParam("username")String username) throws Exception {
+returns a list of user trips
+
+**GET** http://drivip.neodoo.es:8080/renting/v1/list_travels?username=email
+
+### **Parameters**
+_____email_____: the email of the username. example:alejandro@gmail.com
+
+### **Request**
+
+**Headers**
+
+
+### **Response**
+
+{
+>"response":[
+>>{
+>>>"vin":"1818GGJ",
+"model":"X",
+"date_start":1505209861000,
+"latitude_start":41.65021,
+"longitude_start":-0.8799,
+"date_end":1505209887000,
+"latitude_end":41.65021,
+"longitude_end":-0.8799,
+"cost":0.09,
+"time":25755.0
+
+}
+
+],
+
+"count":1
+
+}
+
+***
 
 ## Registrar al usuario
 
-POST
-http://drivip.neodoo.es:8080/renting/v1/register
-public Response register(@QueryParam("username") String username, @QueryParam("password") String pass){
+register the user on the authentication server
+
+**POST** http://drivip.neodoo.es:8080/renting/v1/register?username=email&password=password
+
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com    
+_____password_____: the password of the user. example_password123$  
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+{
+>"response":{
+>>"result":true,
+"reason":"Usuario registrado correctamente"
+
+}
+
+}
