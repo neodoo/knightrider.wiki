@@ -24,10 +24,7 @@ returns a list with available free vehicles
 "latitude":41.6563497,  
 "longitude":-0.876566,  
 "inside_temp":0.0,  
-"outside_temp":0.0,  ### **Parameters**
-____email____:the email of the user. example:alejandro@gmail.com
-____vehicle_id_____: the id og the vehicle. example:1
-
+"outside_temp":0.0,
 "sun_roof":true,  
 "model":"S"  
 
