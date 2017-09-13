@@ -1,8 +1,8 @@
-TODO Keycloak
-
 # JBoss Keycloak
 
 This project lets add authentication to applications and secure services with minimum fuss.
+
+Mobile application uses this erver for authentication before consuming Car API and Renting Services.
 
 More info in [Keycloak project](http://www.keycloak.org).
 
