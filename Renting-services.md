@@ -11,29 +11,27 @@ returns a list with available free vehicles
 **Headers**
 
 ### **Response**
-{  
-> "response":[  
->>{  
->>>"id_vehicle":1,  
-"state":"online",  
-"rent_state":"free",  
-"color":"rojo",  
-"vin":"1010DKR",  
-"battery_level":40,  
-"battery_range":99.0,  
-"latitude":41.6563497,  
-"longitude":-0.876566,  
-"inside_temp":0.0,  
-"outside_temp":0.0,
-"sun_roof":true,  
-"model":"S"  
 
-}  
-
-],  
-"count":1  
-
-}  
+    {  
+      "response":[  
+        {  
+          "id_vehicle":1,  
+          "state":"online",  
+          "rent_state":"free",  
+          "color":"rojo",  
+          "vin":"1010DKR",  
+          "battery_level":40,  
+          "battery_range":99.0,  
+          "latitude":41.6563497,  
+          "longitude":-0.876566,  
+          "inside_temp":0.0,  
+          "outside_temp":0.0,
+          "sun_roof":true,  
+          "model":"S"  
+        }  
+      ],  
+      "count":1  
+    }  
 
 ***
 
@@ -51,30 +49,26 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 **Headers**
 
 ### **Response**
-{
->"response":[
->>{
->>>"id_vehicle":1,
-"state":"online",
-"rent_state":"reserved",
-"color":"rojo",
-"vin":"1010DKR",
-"battery_level":40,
-"battery_range":99.0,
-"latitude":41.6563497,
-"longitude":-0.876566,
-"inside_temp":0.0,
-"outside_temp":0.0,
-"sun_roof":true,
-"model":"S"
-
-}
-
-],
-
-"count":1
-
-}
+    {
+      "response":[
+        {
+          "id_vehicle":1,
+          "state":"online",
+          "rent_state":"reserved",
+          "color":"rojo",
+          "vin":"1010DKR",
+          "battery_level":40,
+          "battery_range":99.0,
+          "latitude":41.6563497,
+          "longitude":-0.876566,
+          "inside_temp":0.0,
+          "outside_temp":0.0,
+          "sun_roof":true,
+          "model":"S"   
+        }
+      ],
+      "count":1
+    }
 
 ***
 ## Reservar un vehículo
