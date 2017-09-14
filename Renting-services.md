@@ -170,11 +170,11 @@ Authorization:Bearer {access_token}
 
 ***
 
-## Alquilar un vehículo
+## Comenzar viaje con el vehículo
 
-rent a vehicle
+Start travel
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent_start?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/travel_start?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
@@ -196,11 +196,11 @@ Authorization:Bearer {access_token}
 
 ***
 
-## Finalizar alquiler del coche
+## Finalizar viaje del coche
 
-finishes the rental of the car and returns the rental price
+finishes the travel of the car and returns the rental price
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent_finish?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/travel_finish?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
