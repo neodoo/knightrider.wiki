@@ -4,13 +4,20 @@ This is a list of REST services used in our mobile application but also an API f
 
 returns a list with available free vehicles
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/show_free_vehicles
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/free
+
+### **Parameters**
 
 ### **Request**
 
 **Headers**
 
 ### **Response**
+
+**Headers:**
+Content-Type:application/json
+
+**Body:**
 
     {  
       "response":[  
@@ -39,7 +46,7 @@ returns a list with available free vehicles
 
 returns a list with reserved vehicles
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/show_reserved_vehicles?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/booked?username=email
 
 ### **Parameters**
 _____email_____: the email of the username. example:alejandro@gmail.com
@@ -75,7 +82,7 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 reserve a vehicle
 
-**POST** http://drivip.neodoo.es:8080/renting/v1/book?username=email&vehicle=vehicle_id
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/book?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
@@ -100,7 +107,7 @@ Authorization:Bearer {access_token}
 
 free the vehicle
 
-**POST** http://drivip.neodoo.es:8080/renting/v1/liberated?username=email&vehicle=vehicle_id
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/state/liberated?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
