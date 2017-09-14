@@ -82,11 +82,11 @@ _____email_____: the email of the username. example:alejandro@gmail.com
     }
 
 ***
-## Reservar un vehículo
+## Bloquear un vehículo
 
-reserve a vehicle
+Block a vehicle
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/book?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/block?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
@@ -109,9 +109,9 @@ Authorization:Bearer {access_token}
 
 ## Liberar el vehiculo
 
-free the vehicle
+Unblock the vehicle
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/free?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/unblock?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
