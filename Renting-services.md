@@ -146,6 +146,17 @@ _____vehicle_id_____: the id og the vehicle. example:1
 **Headers**
 Authorization:Bearer {access_token}
 
+### **Response**
+   
+    {
+      "response":{
+        "result":true,
+        "reason":"Ha comenzado su alquiler"
+      }
+    }
+
+***
+
 ## Finalizar alquiler del coche
 
 finishes the rental of the car and returns the rental price
@@ -167,18 +178,6 @@ Authorization:Bearer {access_token}
       "response":{
         "result":true,
         "reason":"9.55"
-      }
-    }
-
-***
-
-
-### **Response**
-   
-    {
-      "response":{
-        "result":true,
-        "reason":"Ha comenzado su alquiler"
       }
     }
 
