@@ -286,7 +286,7 @@ Authorization:Bearer {access_token}
 
 returns information about the user
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/show_my_profile?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/customer/profile?username=email
 
 ### **Parameters**
 _____email_____: the email of the username. example:alejandro@gmail.com
@@ -311,9 +311,9 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ## Listar los viajes del usuario
 
-returns a list of user trips
+returns a list of user travels trips
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/list_travels?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/customer/travels?username=email
 
 ### **Parameters**
 _____email_____: the email of the username. example:alejandro@gmail.com
@@ -344,27 +344,3 @@ _____email_____: the email of the username. example:alejandro@gmail.com
     }
 
 ***
-
-## Registrar al usuario
-
-register the user on the authentication server
-
-**POST** http://drivip.neodoo.es:8080/renting/v1/register?username=email&password=password
-
-### **Parameters**
-_____email_____:the email of the user. example:alejandro@gmail.com    
-_____password_____: the password of the user. example_password123$  
-
-### **Request**
-
-**Headers**
-
-### **Response**
-
-
-    {
-      "response":{
-        "result":true,
-        "reason":"Usuario registrado correctamente"
-      }
-    }
