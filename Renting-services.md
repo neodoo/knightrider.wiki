@@ -226,7 +226,7 @@ Authorization:Bearer {access_token}
 
 returns information about the rented car
 
-**GET** http://drivip.neodoo.es:8080/api/v1/vehicles/vehicle_id/state/traveling?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/customer/traveling_details?username=email
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
