@@ -79,7 +79,7 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ***
 
-## Obtener el vehículo con el que se está viajando
+## Obtener el vehículo con el que se está viajando si existe
 
 returns a list with rented cars
 
@@ -222,11 +222,11 @@ Authorization:Bearer {access_token}
 
 ***
 
-## Ver alquiler en curso
+## Ver datos del viaje en curso
 
 returns information about the rented car
 
-**GET** http://drivip.neodoo.es:8080/api/v1/vehicles/vehicle/state/rented?username=email
+**GET** http://drivip.neodoo.es:8080/api/v1/vehicles/vehicle_id/state/traveling?username=email
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
