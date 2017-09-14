@@ -33,6 +33,7 @@ List of features functionality to monitor and control the Model S remotely :
     * Stop Charging
     * Flash Lights
     * Honk Horn
+    * Unlock Doors
     * Lock Doors
     * Set Temperature
     * Start HVAC System
@@ -49,4 +50,4 @@ The project is a WAR application that implements the Tesla API specification.
 
 This project is made with Java EE platform using servlets, JPA and REST services. 
 
-To these services, the mobile rental car application is connected.
+Although we have all these services our mobile rental car application will only use the services of **Driving and Position**, **Unlock Doors** and **Lock Doors**, in the future probably we will use **Climate Settings** and **Set Temperature** too.
