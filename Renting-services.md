@@ -78,6 +78,45 @@ _____email_____: the email of the username. example:alejandro@gmail.com
     }
 
 ***
+
+## Comprobar alquiler
+
+returns a list with rented cars
+
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/rented?username=email
+
+### **Parameters**
+_____email_____: The email of the user. Example: alejandro@gmail.com  
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+    {
+      "response":[
+        {
+          "id_vehicle":3,
+          "state":"online",
+          "rent_state":"rented",
+          "color":"azul",
+          "vin":"1818GGJ",
+          "battery_level":90,
+          "battery_range":454.0,
+          "latitude":41.65021,
+          "longitude":-0.8799,
+          "inside_temp":0.0,
+          "outside_temp":0.0,
+          "sun_roof":true,
+          "model":null
+        }
+      ],
+      "count":1
+    }
+
+***
+
 ## Bloquear un vehículo
 
 Block a vehicle
@@ -179,44 +218,6 @@ Authorization:Bearer {access_token}
         "result":true,
         "reason":"9.55"
       }
-    }
-
-***
-
-## Comprobar alquiler
-
-returns a list with rented cars
-
-**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/rented?username=email
-
-### **Parameters**
-_____email_____: The email of the user. Example: alejandro@gmail.com  
-
-### **Request**
-
-**Headers**
-
-### **Response**
-
-    {
-      "response":[
-        {
-          "id_vehicle":3,
-          "state":"online",
-          "rent_state":"rented",
-          "color":"azul",
-          "vin":"1818GGJ",
-          "battery_level":90,
-          "battery_range":454.0,
-          "latitude":41.65021,
-          "longitude":-0.8799,
-          "inside_temp":0.0,
-          "outside_temp":0.0,
-          "sun_roof":true,
-          "model":null
-        }
-      ],
-      "count":1
     }
 
 ***
