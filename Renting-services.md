@@ -146,6 +146,32 @@ _____vehicle_id_____: the id og the vehicle. example:1
 **Headers**
 Authorization:Bearer {access_token}
 
+## Finalizar alquiler del coche
+
+finishes the rental of the car and returns the rental price
+
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent_finish?username=email
+
+### **Parameters**
+_____email_____:the email of the user. example:alejandro@gmail.com  
+_____vehicle_id_____: the id og the vehicle. example:1
+
+### **Request**
+
+**Headers**
+Authorization:Bearer {access_token}
+
+### **Response**
+
+    {
+      "response":{
+        "result":true,
+        "reason":"9.55"
+      }
+    }
+
+***
+
 
 ### **Response**
    
@@ -215,32 +241,6 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
       "response":{
         "battery_start":90,
         "date_start":1505331391000
-      }
-    }
-
-***
-
-## Finalizar alquiler del coche
-
-finishes the rental of the car and returns the rental price
-
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent/finish?username=email
-
-### **Parameters**
-_____email_____:the email of the user. example:alejandro@gmail.com  
-_____vehicle_id_____: the id og the vehicle. example:1
-
-### **Request**
-
-**Headers**
-Authorization:Bearer {access_token}
-
-### **Response**
-
-    {
-      "response":{
-        "result":true,
-        "reason":"9.55"
       }
     }
 
