@@ -87,14 +87,12 @@ _____vehicle_id_____: the id og the vehicle. example:1
 Authorization:Bearer {access_token}
 
 ### **Response**
-{
->"response":{
->>"result":true,
-"reason":""
-
-}
-
-}
+    {
+      "response":{
+        "result":true,
+        "reason":""
+      }
+    }
 
 ***
 
@@ -114,12 +112,13 @@ _____vehicle_id_____: the id og the vehicle. example:1
 Authorization:Bearer {access_token}
 
 ### **Response**
+    
 {
->"response{"response":
->>"result":true,
-"reason":"Su coche ha sido liberado"
-
-}
+      "response":{
+        "result":true,
+        "reason":"Si vehiculo ha sido liberado"
+      }
+    }
 
 }
 
@@ -142,14 +141,13 @@ Authorization:Bearer {access_token}
 
 
 ### **Response**
-{
->"response":{
->>"result":true,
-"reason":"Ha comenzado su alquiler"
-
-}
-
-}
+   
+    {
+      "response":{
+        "result":true,
+        "reason":"Ha comenzado su alquiler"
+      }
+    }
 
 ***
 
@@ -179,14 +177,13 @@ _____creditCardDate_____: The Expiration date of the user's credit card. Example
 **Headers**
 
 ### **Response**
-{
->"response":{
->>"result":true,
-"reason":"Usuario registrado correctamente"
 
-}
-
-}
+    {
+      "response":{
+        "result":true,
+        "reason":"Usuario registrado correctamente"
+      }
+    }
 
 ***
 
@@ -205,30 +202,26 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 
 ### **Response**
 
-{
->"response":[
->>{
->>>"id_vehicle":3,
-"state":"online",
-"rent_state":"rented",
-"color":"azul",
-"vin":"1818GGJ",
-"battery_level":90,
-"battery_range":454.0,
-"latitude":41.65021,
-"longitude":-0.8799,
-"inside_temp":0.0,
-"outside_temp":0.0,
-"sun_roof":true,
-"model":null
-
-}
-
-],
-
-"count":1
-
-}
+    {
+      "response":[
+        {
+          "id_vehicle":3,
+          "state":"online",
+          "rent_state":"rented",
+          "color":"azul",
+          "vin":"1818GGJ",
+          "battery_level":90,
+          "battery_range":454.0,
+          "latitude":41.65021,
+          "longitude":-0.8799,
+          "inside_temp":0.0,
+          "outside_temp":0.0,
+          "sun_roof":true,
+          "model":null
+        }
+      ],
+      "count":1
+    }
 
 ***
 
@@ -247,14 +240,12 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 
 ### **Response**
 
-{
->"response":{
->>"battery_start":90,
-"date_start":1505331391000
-
-}
-
-}
+    {
+      "response":{
+        "battery_start":90,
+        "date_start":1505331391000
+      }
+    }
 
 ***
 
@@ -274,14 +265,13 @@ _____vehicle_id_____: the id og the vehicle. example:1
 Authorization:Bearer {access_token}
 
 ### **Response**
-{
->"response":{
->>"result":true,
-"reason":"9.55"
 
-}
-
-}
+    {
+      "response":{
+        "result":true,
+        "reason":"9.55"
+      }
+    }
 
 ***
 
@@ -300,17 +290,15 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ### **Response**
 
-{
->"response":{
->>"num_travels":6,
-"cost":92.39,
-"time":2.6396935E7,
-"average":15.4,
-"name":"alejandro"
-
-}
-
-}
+    {
+      "response":{
+        "num_travels":6,
+        "cost":92.39,
+        "time":2.6396935E7,
+        "average":15.4,
+        "name":"alejandro"
+      }
+    }
 
 ***
 
@@ -330,27 +318,23 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ### **Response**
 
-{
->"response":[
->>{
->>>"vin":"1818GGJ",
-"model":"X",
-"date_start":1505209861000,
-"latitude_start":41.65021,
-"longitude_start":-0.8799,
-"date_end":1505209887000,
-"latitude_end":41.65021,
-"longitude_end":-0.8799,
-"cost":0.09,
-"time":25755.0
-
-}
-
-],
-
-"count":1
-
-}
+    {
+      "response":[
+        {
+          "vin":"1818GGJ",
+          "model":"X",
+          "date_start":1505209861000,
+          "latitude_start":41.65021,
+          "longitude_start":-0.8799,
+          "date_end":1505209887000,
+          "latitude_end":41.65021,
+          "longitude_end":-0.8799,
+          "cost":0.09,
+          "time":25755.0
+        }
+      ],
+      "count":1
+    }
 
 ***
 
@@ -370,11 +354,10 @@ _____password_____: the password of the user. example_password123$
 
 ### **Response**
 
-{
->"response":{
->>"result":true,
-"reason":"Usuario registrado correctamente"
 
-}
-
-}
+    {
+      "response":{
+        "result":true,
+        "reason":"Usuario registrado correctamente"
+      }
+    }
