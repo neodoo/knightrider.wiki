@@ -46,7 +46,7 @@ Content-Type:application/json
 
 returns vehicle booked if exists
 
-**GET** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle/state/booked?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/booked?username=email
 
 ### **Parameters**
 _____email_____: the email of the username. example:alejandro@gmail.com
@@ -135,7 +135,7 @@ Authorization:Bearer {access_token}
 
 rent a vehicle
 
-**POST** http://drivip.neodoo.es:8080/renting/v1/rent?username=email&vehicle=vehicle_id
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent/start?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
@@ -160,9 +160,9 @@ Authorization:Bearer {access_token}
 
 ## Registrar en la base de datos
 
-registers the user in the database
+registers the customer in the system
 
-**POST** http://drivip.neodoo.es:8080/renting/v1/registerBd?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
+**POST** http://drivip.neodoo.es:8080/api/1/customer/register?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
@@ -198,7 +198,7 @@ _____creditCardDate_____: The Expiration date of the user's credit card. Example
 
 returns a list with rented cars
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/check_rent?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/rented?username=email
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
@@ -236,7 +236,7 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 
 returns information about the rented car
 
-**GET** http://drivip.neodoo.es:8080/renting/v1/show_rent?username=email
+**GET** http://drivip.neodoo.es:8080/api/v1/vehicles/vehicle/state/rented?username=email
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
@@ -260,7 +260,7 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 
 finishes the rental of the car and returns the rental price
 
-**POST** http://drivip.neodoo.es:8080/renting/v1/finish?username=email&vehicle=vehicle_id
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent/finish?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
