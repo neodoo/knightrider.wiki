@@ -1,10 +1,10 @@
 This is a list of REST services used in our mobile application but also an API for external integration.
 
-## Obtener listado de vehículos libres
+## Obtener listado de vehículos desbloqueados
 
 returns a list with available free vehicles
 
-**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/free
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/unblocked
 
 ### **Parameters**
 
