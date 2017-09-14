@@ -44,9 +44,9 @@ Content-Type:application/json
 
 ## Obtener vehículos reservados
 
-returns a list with reserved vehicles
+returns vehicle booked if exists
 
-**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/booked?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle/state/booked?username=email
 
 ### **Parameters**
 _____email_____: the email of the username. example:alejandro@gmail.com
@@ -86,7 +86,7 @@ reserve a vehicle
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
-_____vehicle_id_____: the id og the vehicle. example:1
+_____vehicle_id_____: the id of the vehicle. example:1
 
 ### **Request**
 
@@ -107,7 +107,7 @@ Authorization:Bearer {access_token}
 
 free the vehicle
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/state/liberated?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/free?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
