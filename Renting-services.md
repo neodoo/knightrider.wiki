@@ -1,6 +1,6 @@
 This is a list of REST services used in our mobile application but also an API for external integration.
 
-## Obtener vehículos libres
+## Obtener listado de vehículos libres
 
 returns a list with available free vehicles
 
@@ -42,7 +42,7 @@ Content-Type:application/json
 
 ***
 
-## Obtener vehículos bloqueados
+## Obtener listado de vehículos bloqueados
 
 returns vehicle booked if exists
 
@@ -79,7 +79,7 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ***
 
-## Comprobar alquiler
+## Obtener listado de vehículos alquilados
 
 returns a list with rented cars
 
