@@ -42,10 +42,6 @@ Content-Type:application/json
 
 ***
 
-
-XXXXXX
-
-
 ## Obtener vehículos bloqueados
 
 returns vehicle booked if exists
@@ -107,7 +103,7 @@ Authorization:Bearer {access_token}
 
 ***
 
-## Liberar el vehiculo
+## Desbloquear el vehiculo
 
 Unblock the vehicle
 
