@@ -135,7 +135,7 @@ Authorization:Bearer {access_token}
 
 rent a vehicle
 
-**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent/start?username=email
+**POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/rent_start?username=email
 
 ### **Parameters**
 _____email_____:the email of the user. example:alejandro@gmail.com  
@@ -153,42 +153,6 @@ Authorization:Bearer {access_token}
       "response":{
         "result":true,
         "reason":"Ha comenzado su alquiler"
-      }
-    }
-
-***
-
-## Registrar en la base de datos
-
-registers the customer in the system
-
-**POST** http://drivip.neodoo.es:8080/api/1/customer/register?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
-
-### **Parameters**
-_____email_____: The email of the user. Example: alejandro@gmail.com  
-_____password_____: The password of the user. Example: password123$     
-_____name_____: The name of the user. Example: Alejandro.  
-_____surname_____: The surname of the user. Example: Hernandez Pardos.  
-_____birthday_____: The birthday of the user. Example: 1999-01-01   
-_____phone_____: The phone number of the suer. Example:666666666  
-_____driveNumber_____: The number of the user's driving license. Example:12345678j  
-_____driveDate_____: The Expiration date of the user's driving license. Example: 1999-01-01  
-_____creditNumber_____: The number of the user's credit card. Example: 1234567898765  
-_____creditCardName_____: The name of the credit card owner. Example Alejandro Hernandez Pardos  
-_____creditCardCVS_____: The CVS of the credir card. Example: 123  
-_____creditCardDate_____: The Expiration date of the user's credit card. Example: 1999-01-01  
-
-
-### **Request**
-
-**Headers**
-
-### **Response**
-
-    {
-      "response":{
-        "result":true,
-        "reason":"Usuario registrado correctamente"
       }
     }
 
@@ -341,6 +305,43 @@ _____email_____: the email of the username. example:alejandro@gmail.com
         }
       ],
       "count":1
+    }
+
+***
+
+
+## Registrar en la base de datos
+
+registers the customer in the system
+
+**POST** http://drivip.neodoo.es:8080/api/1/customer/register?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
+
+### **Parameters**
+_____email_____: The email of the user. Example: alejandro@gmail.com  
+_____password_____: The password of the user. Example: password123$     
+_____name_____: The name of the user. Example: Alejandro.  
+_____surname_____: The surname of the user. Example: Hernandez Pardos.  
+_____birthday_____: The birthday of the user. Example: 1999-01-01   
+_____phone_____: The phone number of the suer. Example:666666666  
+_____driveNumber_____: The number of the user's driving license. Example:12345678j  
+_____driveDate_____: The Expiration date of the user's driving license. Example: 1999-01-01  
+_____creditNumber_____: The number of the user's credit card. Example: 1234567898765  
+_____creditCardName_____: The name of the credit card owner. Example Alejandro Hernandez Pardos  
+_____creditCardCVS_____: The CVS of the credir card. Example: 123  
+_____creditCardDate_____: The Expiration date of the user's credit card. Example: 1999-01-01  
+
+
+### **Request**
+
+**Headers**
+
+### **Response**
+
+    {
+      "response":{
+        "result":true,
+        "reason":"Usuario registrado correctamente"
+      }
     }
 
 ***
