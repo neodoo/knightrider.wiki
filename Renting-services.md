@@ -42,9 +42,9 @@ Content-Type:application/json
 
 ***
 
-## Obtener listado de vehículos bloqueados
+## Obtener el vehículo bloqueado si existe
 
-returns vehicle booked if exists
+returns the vehicle blocked if exists
 
 **GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/blocked?username=email
 
@@ -79,11 +79,11 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ***
 
-## Obtener listado de vehículos alquilados
+## Obtener el vehículo con el que se está viajando
 
 returns a list with rented cars
 
-**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/rented?username=email
+**GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/traveling?username=email
 
 ### **Parameters**
 _____email_____: The email of the user. Example: alejandro@gmail.com  
