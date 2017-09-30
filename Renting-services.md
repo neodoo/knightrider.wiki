@@ -4,6 +4,14 @@
 
 This module is used by mobile application and any integration to an external system.
 
+The project uses this technologies :
+* Java EE platform: Servlets / JSP and JPA.
+* Resteasy for rest services.
+* Apache Tomcat 8
+* Keycloak connector for security.
+* Database MySQL / MariaDB.
+* Centos 7.
+
 # Installation
 
 If you do it manually, you have to:
