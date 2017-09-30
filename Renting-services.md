@@ -3,9 +3,10 @@
 renting-services contains Renting services project, which is a web application (WAR) with Rest renting services.
 
 If you do it manually, you have to:
-1. Copy WAR file in $TOMCAT_HOME/webapps directory 
-2. Create directory $TOMCAT/HOME/Catalina/drivip.neodoo.es
-3. Create context file ROOT.xml, configure jndi database access (jdbc/knightrider) and copy to $TOMCAT/HOME/Catalina/drivip.neodoo.es
+1. Create database and import schema and data in MySQL / MariaDB.
+2. Copy WAR file in $TOMCAT_HOME/webapps directory 
+3. Create directory $TOMCAT/HOME/Catalina/drivip.neodoo.es
+4. Create context file ROOT.xml, configure jndi database access (jdbc/knightrider) and copy to $TOMCAT/HOME/Catalina/drivip.neodoo.es
 
 If you prefer, you can execute vagrant from parent project and the project will be deployed automatically.
 
