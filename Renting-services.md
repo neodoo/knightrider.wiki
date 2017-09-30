@@ -1,6 +1,10 @@
 # Introduction
 
-renting-services contains Renting services project, which is a web application (WAR) with Rest renting services.
+**renting-services** contains Renting services project, which is a web application (WAR) with Rest renting services.
+
+This module is used by mobile application and any integration to an external system.
+
+# Installation
 
 If you do it manually, you have to:
 1. Create database and import schema and data in MySQL / MariaDB.
