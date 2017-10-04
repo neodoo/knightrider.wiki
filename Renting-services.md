@@ -51,7 +51,7 @@ Content-Type:application/json
           "id_vehicle":1,  
           "state":"online",  
           "rent_state":"free",  
-          "color":"rojo",  
+          "color":"red",  
           "vin":"1010DKR",  
           "battery_level":40,  
           "battery_range":99.0,  
@@ -68,7 +68,7 @@ Content-Type:application/json
 
 ***
 
-## Obtener el vehículo bloqueado si existe
+## Get vehicle blocked if it exists
 
 returns the vehicle blocked if exists
 
@@ -90,8 +90,8 @@ Content-Type:application/json
         {
           "id_vehicle":1,
           "state":"online",
-          "rent_state":"reserved",
-          "color":"rojo",
+          "rent_state":"blocked",
+          "color":"red",
           "vin":"1010DKR",
           "battery_level":40,
           "battery_range":99.0,
@@ -108,9 +108,9 @@ Content-Type:application/json
 
 ***
 
-## Obtener el vehículo con el que se está viajando si existe
+## Get the vehicle you are traveling with if it exists
 
-returns a list with rented cars
+returns a list with traveling cars
 
 **GET** http://drivip.neodoo.es:8080/api/1/vehicles/state/traveling?username=email
 
@@ -130,8 +130,8 @@ Content-Type:application/json
         {
           "id_vehicle":3,
           "state":"online",
-          "rent_state":"rented",
-          "color":"azul",
+          "rent_state":"traveling",
+          "color":"blue",
           "vin":"1818GGJ",
           "battery_level":90,
           "battery_range":454.0,
@@ -148,7 +148,7 @@ Content-Type:application/json
 
 ***
 
-## Bloquear un vehículo
+## Block a vehicle
 
 Block a vehicle
 
@@ -176,7 +176,7 @@ Content-Type:application/json
 
 ***
 
-## Desbloquear el vehiculo
+## Unblock the vehicle
 
 Unblock the vehicle
 
@@ -204,7 +204,7 @@ Content-Type:application/json
 
 ***
 
-## Comenzar viaje con el vehículo
+## Start travel with the vehicle
 
 Start travel
 
@@ -226,15 +226,15 @@ Content-Type:application/json
     {
       "response":{
         "result":true,
-        "reason":"Ha comenzado su alquiler"
+        "reason":"Your travel has started"
       }
     }
 
 ***
 
-## Finalizar viaje del coche
+## Finish the travel of the vehicle
 
-finishes the travel of the car and returns the rental price
+finishes the travel of the car and returns the travel price
 
 **POST** http://drivip.neodoo.es:8080/api/1/vehicles/vehicle_id/travel_finish?username=email
 
@@ -260,9 +260,9 @@ Content-Type:application/json
 
 ***
 
-## Ver datos del viaje en curso
+## view current travel details
 
-returns information about the rented car
+returns information about the traveling car
 
 **GET** http://drivip.neodoo.es:8080/api/1/customer/traveling_details?username=email
 
@@ -287,7 +287,7 @@ Content-Type:application/json
 
 ***
 
-## Ver el perfil
+## Show Profile
 
 returns information about the user
 
@@ -317,7 +317,7 @@ Content-Type:application/json
 
 ***
 
-## Listar los viajes del usuario
+## List user travels
 
 returns a list of user travels trips
 
@@ -356,7 +356,7 @@ Content-Type:application/json
 ***
 
 
-## Registrar en la base de datos
+## Register user in the system
 
 registers the customer in the system
 
@@ -388,7 +388,7 @@ Content-Type:application/json
     {
       "response":{
         "result":true,
-        "reason":"Usuario registrado correctamente"
+        "reason":"User successfully registered"
       }
     }
 
