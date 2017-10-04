@@ -26,7 +26,7 @@ If you prefer, you can execute vagrant from parent project and the project will 
 
 This is a list of REST services used in our mobile application but also an API for external integration.
 
-## Obtener listado de vehículos desbloqueados
+## Get unlocked vehicle listingGet unlocked vehicle listing
 
 returns a list with available free vehicles
 
@@ -79,9 +79,12 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 
 ### **Request**
 
-**Headers**
+**Headers:**
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
+
     {
       "response":[
         {
@@ -116,9 +119,11 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 
 ### **Request**
 
-**Headers**
+**Headers:**
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":[
@@ -155,10 +160,13 @@ _____vehicle_id_____: the id of the vehicle. example:1
 
 ### **Request**
 
-**Headers**
+**Headers:**
 Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
+
     {
       "response":{
         "result":true,
@@ -180,10 +188,12 @@ _____vehicle_id_____: the id og the vehicle. example:1
 
 ### **Request**
 
-**Headers**
+**Headers:**
 Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
    
     {
       "response":{
@@ -206,10 +216,12 @@ _____vehicle_id_____: the id og the vehicle. example:1
 
 ### **Request**
 
-**Headers**
+**Headers:**
 Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
    
     {
       "response":{
@@ -236,6 +248,8 @@ _____vehicle_id_____: the id og the vehicle. example:1
 Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":{
@@ -258,8 +272,11 @@ _____email_____: The email of the user. Example: alejandro@gmail.com
 ### **Request**
 
 **Headers**
+Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":{
@@ -282,8 +299,11 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 ### **Request**
 
 **Headers**
+Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":{
@@ -309,9 +329,11 @@ _____email_____: the email of the username. example:alejandro@gmail.com
 ### **Request**
 
 **Headers**
-
+Authorization:Bearer {access_token}
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":[
@@ -360,6 +382,8 @@ _____creditCardDate_____: The Expiration date of the user's credit card. Example
 **Headers**
 
 ### **Response**
+**Headers:**
+Content-Type:application/json
 
     {
       "response":{
