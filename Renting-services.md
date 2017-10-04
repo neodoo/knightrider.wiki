@@ -184,15 +184,13 @@ _____vehicle_id_____: the id og the vehicle. example:1
 Authorization:Bearer {access_token}
 
 ### **Response**
-    
-{
+   
+    {
       "response":{
         "result":true,
-        "reason":"Si vehiculo ha sido liberado"
+        "reason":"Your vehicule is unblocked"
       }
     }
-
-}
 
 ***
 
