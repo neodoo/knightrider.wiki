@@ -26,7 +26,7 @@ If you prefer, you can execute vagrant from parent project and the project will 
 
 This is a list of REST services used in our mobile application but also an API for external integration.
 
-## Get unlocked vehicle listingGet unlocked vehicle listing
+## Get unlocked vehicles list
 
 returns a list with available free vehicles
 
