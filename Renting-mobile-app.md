@@ -16,7 +16,7 @@ You have to:
 
 # Mobile App
 
-In the Home page, we can see our city map, in this case zaragoza, with all the unblocked cars or if we are traveling with some car we will see that car. In this page we can see the unblocked cars in green and orange. green means the car has more than 65% of battery, orange has less than 65%. In black we can see our blocked or traveling car. The black point is the user position.
+In the Home page, we can see our city map, in this case Zaragoza, with all the unblocked cars or if we are traveling with some car we will see that car. In this page we can see the unblocked cars in green and orange. green means the car has more than 65% of battery, orange has less than 65%. If we had a car blocked, we would see it black. The black point is the user position.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/NtODYm.jpg)
 In this picture we can see 4 unblocked cars and our position.
@@ -31,3 +31,25 @@ This request don't need authentication so all user can see the unblocked vehicle
 Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/uSL8vy.png)
+
+If we select a car we can see details of it and we can choose if we want to block the car or start traveling with it. Here we can se the picture.
+
+
+
+
+When we rent a car, we only see our rented car in the home page. we can see it in this picture.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/gppbWH.jpg)
+In this case the client only do 1 request to the server and with the response we know that we are traveling so we don't need see the other vehicles.
+
+1. http://localhost:8080/renting-services/api/1/vehicles/state/traveling?username=
+
+Here we can see the schema.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/5vrYYA.png)
+
+Now 
+
+
+
+
