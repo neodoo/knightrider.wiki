@@ -35,11 +35,7 @@ Here we can see the schema.
 
 If we select a car we can see details of it and we can choose if we want to block the car or start traveling with it. Here we can se the picture.
 
-<------------------>
-
-![](http://imagizer.imageshack.us/v2/1024x768q90/924/gppbWH.jpg)
-
-<------------------>
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/DTccOo.jpg)
 
 If we touch the information panel this will become larger and show more information. Here we can see the picture.
 
@@ -69,7 +65,7 @@ When we touch our traveling car we do another request to the server this time we
 
 Here we can see the schema.
 
-![](http://imagizer.imageshack.us/v2/1024x768q90/923/5vrYYA.png)
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/rMk0Sj.png)
 
 
 
