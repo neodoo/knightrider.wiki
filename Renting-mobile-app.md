@@ -45,9 +45,16 @@ If we touch the information panel this will become larger and show more informat
 
 If we want to block a car or to start a travel we need authentication, this means that we need to be registered in our system. If we are already registered when blocking a car we will make a request to our keycloak server that will return the access token with which we can make the protected calls. Once we have the token we must include it in all calls that require authentication. Here we can see the schema for block a car.
 
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+2. http://localhost:8080/renting-services/api/1/vehicles/{vehicleId}/block?username=
+
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/o7Dr8Y.png)
 
 And here we can see the schema for rent a car. In these two cases we will have to obtain the token before communicating with our server.
+
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+2. http://localhost:8080/renting-services/api/1/vehicles/{vehicleId}/block?username=
+3. http://{vehicleIp}:8080/car-services/api/1/vehicle/{vehicleId}/command/door_unlock
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/924/nIgmPW.png)
 
@@ -77,8 +84,8 @@ Here we can see the schema.
 
 If we finish our travel we have to do 2 request.
 
-2. http://localhost:8080/renting-services/api/1/customer/travel_finish?username=
-3. http://{vehicleIp}:8080/car-services/api/1/vehicle/{vehicleId}/command/door_lock
+1. http://localhost:8080/renting-services/api/1/customer/travel_finish?username=
+2. http://{vehicleIp}:8080/car-services/api/1/vehicle/{vehicleId}/command/door_lock
 
 Here we can see the schema.
 
@@ -93,6 +100,8 @@ if we want to register in the application we have to select to create an account
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/wWzLSw.jpg)
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/922/0GlbfJ.jpg)
+
+1. http://drivip.neodoo.es:8080/api/1/customer/register?username=email&password=password&name=name&surname=surname&birthday=birthday&phone=phone&driveNumber=driveNumber&driveDate=driveDate&creditNumber=creditNumber&creditCardName=creditCardName&creditCardCVS=creditCardCVS&creditCardDate=creditCardDate
 
 Here we can see the schema.
 
@@ -109,6 +118,13 @@ When we log in our application we do against the server keyclaok therefore we ne
 Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/922/Wf4n5a.png)
+
+Finally in my profile we have to obtain the acces token too because we can see our profile without blocking or starting a travel, so we need 3 request.
+
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+
+
+
 
 
 
