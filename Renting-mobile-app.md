@@ -16,11 +16,13 @@ You have to:
 
 # Mobile App
 
-In the Home page, we can see our city map, in this case Zaragoza, with all the unblocked cars or if we are traveling with some car we will see that car. In this page we can see the unblocked cars in green and orange. green means the car has more than 65% of battery, orange has less than 65%. If we had a car blocked, we would see it black. The black point is the user position.
+In the Home page, we can see our city map, in this case Zaragoza, with all the unblocked cars. In this page we can see the unblocked cars in green and orange. Green means the car has more than 65% of battery, orange has less than 65%. The black point is the user position.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/NtODYm.jpg)
 
-In this picture we can see 4 unblocked cars and our position.
+In this picture we can see 4 unblocked cars and our position. In the next picture we can see 3 unblocked cars and our blocked car.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/zeyBPP.jpg)
 
 In this page we have 3 GET request between the client and the server.
 
