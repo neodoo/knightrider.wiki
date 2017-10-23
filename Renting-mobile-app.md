@@ -7,7 +7,7 @@ The project uses this technologies :
 * Ionic 2.
 * Android sdk.
 
-# Installation
+# Instalation
 
 You have to:
 1. Execute the command: "ionic cordova run android" in the "drivip" folder.
