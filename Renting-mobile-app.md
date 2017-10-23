@@ -84,6 +84,19 @@ Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/922/25jQKX.png)
 
+if we want to register in the application we have to select to create an account in the menu. We have to complete 4 pages, here we can see the pictures.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/lMNVgb.jpg)
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/922/pI7KKp.jpg)
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/wWzLSw.jpg)
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/922/0GlbfJ.jpg)
+
+
+
+
 
 
 
