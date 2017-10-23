@@ -55,6 +55,14 @@ Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/5vrYYA.png)
 
+If we want to block a car or to start a travel we need authentication, this means that we need to be registered in our system. If we are already registered when blocking a car we will make a request to our keycloak server that will return the access token with which we can make the protected calls. Once we have the token we must include it in all calls that require authentication. Here we can see the schema for block a car.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/o7Dr8Y.png)
+
+And here we can see the schema for rent a car. In these two cases we will have to obtain the token before communicating with our server.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/nIgmPW.png)
+
 When we are traveling with one car we can select our car and we can see details from the travel. Here we can see the picture.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/QNdnR8.jpg)
@@ -62,12 +70,21 @@ When we are traveling with one car we can select our car and we can see details 
 When we touch our traveling car we do another request to the server this time we need authentication so first we obtain the acces token from the keycloak server:
 
 1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
-
 2. http://localhost:8080/renting-services/api/1/customer/traveling_details?username=
 
 Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/923/rMk0Sj.png)
+
+If we finish our travel we have to do 3 request.
+
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+2. http://localhost:8080/renting-services/api/1/customer/travel_finish?username=
+3. http://{vehicleIp}:8080/car-services/api/1/vehicle/{vehicleId}/command/door_lock
+
+Here we can see the schema.
+
+
 
 
 
