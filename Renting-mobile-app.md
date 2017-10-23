@@ -63,7 +63,7 @@ When we touch our traveling car we do another request to the server this time we
 
 1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
 
-2. http://localhost:8080/renting-services/api/1/vehicles/state/traveling?username=
+2. http://localhost:8080/renting-services/api/1/customer/traveling_details?username=
 
 Here we can see the schema.
 
