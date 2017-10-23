@@ -94,6 +94,22 @@ if we want to register in the application we have to select to create an account
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/922/0GlbfJ.jpg)
 
+Here we can see the schema.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/922/Yj1FQT.png)
+
+If we want to login to our application we have to select Login. Here we can see the picture.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/3dV7Ds.jpg)
+
+When we log in our application we do against the server keyclaok therefore we need to make 1 request to this.
+
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+
+Here we can see the schema.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/922/Wf4n5a.png)
+
 
 
 
