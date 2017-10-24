@@ -119,11 +119,21 @@ Here we can see the schema.
 
 ![](http://imagizer.imageshack.us/v2/1024x768q90/922/Wf4n5a.png)
 
-Finally in my profile we have to obtain the acces token too because we can see our profile without blocking or starting a travel, so we need 3 request.
+Finally in my profile you can see some data about your account and a list of the travels, if you touch one trip you can see more details of it. Here we can see the pictures.
 
-1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/FfaKOV.jpg)
 
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/Fy53pY.jpg)
 
+In this case we have to obtain the acces token too because we can see our profile without blocking or starting a travel, so we need 3 request.
+
+1. http://localhost:9080/auth/realms/knightrider_realm/protocol/openid-connect/token      
+2. http://localhost:8080/renting-services/api/1/customer/profile?username=
+3. http://localhost:8080/renting-services/api/1/customer/travels?username=
+
+Here we can see the schema.
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/FrGpg0.png)
 
 
 
